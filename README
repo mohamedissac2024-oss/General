@@ -1,0 +1,59 @@
+Triangle Tracker
+Project Name: Triangle Tracker
+
+Date: 2018‑09‑14
+Author: Hamida Mstafa Mohamed
+
+Description
+
+This web application displays various types of triangles (e.g. equilateral, isosceles, scalene, right‑angled) and visually shows what they look like using HTML, CSS, and JavaScript. Users can see differences in side lengths and angles.
+
+Demo / Live Link
+
+You can view the live version hosted via GitHub Pages:
+Live Demo
+ (replace with actual gh‑pages link if different)
+
+Installation
+
+To run this project locally:
+
+git clone https://github.com/hamida-mstafa/Triangle-tracker.git
+cd Triangle-tracker
+open index.html   # or serve via a local HTTP server
+
+Requirements
+
+Git
+
+A modern web browser (Chrome, Firefox, Safari, etc.)
+
+No backend server needed — this is a static front‑end project
+
+Technologies Used
+
+HTML
+
+CSS
+
+JavaScript
+
+Git & GitHub (for version control & hosting)
+
+Usage
+
+Clone the repository.
+
+Open index.html in your browser (or serve it via a local HTTP server).
+
+Interact with the demo to view different triangle types and their properties.
+
+Support & Contact
+
+For any issues, questions, or contributions, you can reach out via GitHub:
+github.com/hamida-mstafa
+
+License
+
+This project is licensed under the MIT License.
+© 2018 Hamida Mstafa Mohamed
